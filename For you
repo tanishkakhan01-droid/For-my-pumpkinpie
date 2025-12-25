@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Love Letter 💌</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Georgia', serif;
+  background: linear-gradient(135deg, #fde2ea, #fef6e4, #e8f6ef);
+  overflow-y: auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.letter {
+  background: rgba(255,255,255,0.95);
+  max-width: 700px;
+  width: 90%;
+  padding: 40px;
+  border-radius: 28px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.12);
+  position: relative;
+  animation: fadeIn 1.5s ease;
+}
+
+h1 {
+  text-align: center;
+  color: #d66a8e;
+  margin-bottom: 25px;
+}
+
+p {
+  color: #444;
+  line-height: 1.8;
+  margin-bottom: 18px;
+}
+
+.heartLine {
+  text-align: center;
+  font-size: 1.6em;
+  margin: 25px 0;
+}
+
+.footer {
+  text-align: center;
+  margin-top: 30px;
+  color: #888;
+  font-size: 0.9em;
+}
+
+/* FLOATING EMOJIS */
+.floating {
+  position: fixed;
+  bottom: -10px;
+  font-size: 24px;
+  animation: floatUp 10s linear infinite;
+}
+
+@keyframes floatUp {
+  from { transform: translateY(0); opacity: 1; }
+  to { transform: translateY(-120vh); opacity: 0; }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(15px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+</style>
+</head>
+
+<body>
+
+<div class="letter">
+  <h1>My Dearest 💗</h1>
+
+  <p>My love, every moment without you feels incomplete 🥹. Even though miles separate us, my heart is always with you. I wish I could hold your hand, see your smile, and never let you go 💞.</p>
+
+  <p>You are the most precious part of my life, my pumpkinpie 🎀. Your strength, your laughter, and even your little quirks make me fall for you over and over again 🫶🏻.</p>
+
+  <p>Whenever you feel lonely or sad, remember that I am right there with you in every heartbeat, every breath, every thought 💓. Nothing in this world could ever change the love I feel for you.</p>
+
+  <p>Until we can be together again, let these words hug you and remind you of how deeply, endlessly, and completely I love you 💌✨.</p>
+
+  <div class="heartLine">🌸💗🫂💗🌸</div>
+
+  <p>Forever yours, <br> 💖 Your Cutuu 💖</p>
+
+  <div class="footer">Made with all my love 💌</div>
+</div>
+
+<script>
+const emojis = ["💗","🌸","💞","🫂","🌷"];
+setInterval(() => {
+  const span = document.createElement("span");
+  span.className = "floating";
+  span.style.left = Math.random() * 100 + "vw";
+  span.style.fontSize = (20 + Math.random() * 15) + "px";
+  span.textContent = emojis[Math.floor(Math.random() * emojis.length)];
+  document.body.appendChild(span);
+  setTimeout(() => span.remove(), 10000);
+}, 600);
+</script>
+
+</body>
+</html>
